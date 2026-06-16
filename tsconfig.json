@@ -1,0 +1,45 @@
+{
+  "compilerOptions": {
+    /* Target & Environment Settings */
+    "target": "ES2022" /* Output modern JavaScript features supported by recent Node.js versions */,
+    "module": "NodeNext" /* Standard module resolution strategy for modern Node.js (supports ESM) */,
+    "moduleResolution": "NodeNext" /* Dictates how TypeScript looks up a file from a given module specifier */,
+    "lib": [
+      "ES2022"
+    ] /* Specifies built-in JS API library files available at runtime */,
+
+    /* File Layout */
+    "rootDir": "./src" /* Locate the root folder of your source files */,
+    "outDir": "./dist" /* Redirect output structure to the directory */,
+
+    /* Interoperability & Compliance */
+    "esModuleInterop": true /* Emits additional JavaScript to ease support for importing CommonJS modules */,
+    "forceConsistentCasingInFileNames": true /* Ensure that casing is correct in imports */,
+    "skipLibCheck": true /* Skip type checking of declaration files (.d.ts) to save compile time */,
+
+    /* Strict Type-Checking Options */
+    "strict": true /* Enable all strict type-checking options */,
+    "noImplicitAny": true /* Raise error on expressions and declarations with an implied 'any' type */,
+    "strictNullChecks": true /* Enable strict null checks */,
+    "strictFunctionTypes": true /* Enable strict checking of function types */,
+    "noImplicitThis": true /* Raise error on 'this' expressions with an implied 'any' type */,
+    "alwaysStrict": true /* Parse in strict mode and emit "use strict" for each source file */,
+
+    /* Additional Quality-of-Life Checks */
+    "noUnusedLocals": true /* Report errors on unused local variables */,
+    "noUnusedParameters": true /* Report errors on unused parameters in functions */,
+    "noImplicitReturns": true /* Report error when not all code paths in function return a value */,
+    "noFallthroughCasesInSwitch": true /* Report errors for fallthrough cases in switch statement */,
+    "noUncheckedIndexedAccess": true /* Include 'undefined' in index signature lookups */,
+
+    /* Debugging */
+    "sourceMap": true /* Create source map files for debuggers to map JS code back to TS code */
+  },
+  "include": [
+    "src/**/*"
+  ] /* Tell TypeScript to only compile files within the src directory */,
+  "exclude": [
+    "node_modules",
+    "dist"
+  ] /* Prevent compiling external libraries and build artifacts */
+}
